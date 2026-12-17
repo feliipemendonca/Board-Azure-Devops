@@ -1,0 +1,48 @@
+{
+  "skills": {
+    "api-design": {
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "computedHash": "81d497a208fd9e18972b4a4a6fadc1a1af1de691382f02fd6d387bb505160a78",
+      "skillPath": "skills/api-design/SKILL.md",
+      "source": "affaan-m/ECC",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "nodejs-best-practices": {
+      "commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+      "computedHash": "0c64135eee89e6d405c3daff4a35781a1990f6748b16ee49da30eae188ff1e93",
+      "skillPath": "cli-tool/components/skills/development/nodejs-best-practices/SKILL.md",
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github"
+    },
+    "playwright-cli": {
+      "commit": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+      "computedHash": "2d650bd01f7cb9d936bc66904e20c0198f493087907ff449300b75f0d043e236",
+      "installMode": "copy",
+      "skillPath": "skills/playwright-cli/SKILL.md",
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github"
+    },
+    "software-architecture": {
+      "commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
+      "computedHash": "4ff0d64a71935d2f1676f67d06902891dbed80d20c989a352264f0b29d6c734b",
+      "skillPath": "skills/software-architecture/SKILL.md",
+      "source": "sickn33/agentic-awesome-skills",
+      "sourceType": "github"
+    },
+    "test-driven-development": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "computedHash": "2782702b2cf69ace085ed30d067b6f8bfd2d777ad51770fc5bdae9cb5c1b5c04",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

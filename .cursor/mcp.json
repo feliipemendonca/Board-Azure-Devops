@@ -1,0 +1,29 @@
+{
+    "mcpServers": {
+      "azure-devops": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@azure-devops/mcp",
+          "AzureDevOps",
+          "-d",
+          "core",
+          "work",
+          "work-items"
+        ]
+      },
+      "context7": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@upstash/context7-mcp"
+        ]
+      },
+      "playwright": {
+        "command": "npx",
+        "args": [
+          "@playwright/mcp@latest"
+        ]
+      }
+    }
+  }
